@@ -1,0 +1,32 @@
+[package]
+name = "harvestype"
+version = "1.0.0"
+description = "Harvest your fields! A derive macro to expose the types of struct or enum fields as associated type aliases."
+keywords = ["derive", "struct", "field", "type", "alias"]
+categories = [
+    "development-tools",
+    "development-tools::procedural-macro-helpers",
+    "rust-patterns",
+]
+repository = "https://codeberg.org/matous-volf/caseidae"
+license = "MPL-2.0"
+readme = "readme.md"
+rust-version = "1.88.0"
+edition = "2024"
+include = ["/src", "/examples", "/tests", "/assets/logo.png"]
+
+[lib]
+proc-macro = true
+
+[dependencies]
+caseidae = "3.0.0"
+darling = { version = "0.24.0", default-features = false }
+either = { version = "1.0.0", default-features = false }
+proc-macro2 = { version = "1.0.91", default-features = false }
+quote = { version = "1.0.35", default-features = false }
+syn = { version = "3.0.0", default-features = false }
+
+[dev-dependencies]
+macrotest = { version = "1.2.1", default-features = false }
+static_assertions = { version = "1.1.0", default-features = false }
+trybuild = { version = "1.0.120", default-features = false }

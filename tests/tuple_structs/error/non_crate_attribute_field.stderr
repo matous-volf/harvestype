@@ -1,0 +1,17 @@
+error: cannot find attribute `rename` in this scope
+ --> tests/tuple_structs/error/non_crate_attribute_field.rs:4:18
+  |
+4 | struct Options(#[rename(Field0)] String, #[skip] String);
+  |                  ^^^^^^
+
+error: cannot find attribute `skip` in this scope
+ --> tests/tuple_structs/error/non_crate_attribute_field.rs:4:44
+  |
+4 | struct Options(#[rename(Field0)] String, #[skip] String);
+  |                                            ^^^^
+
+error[E0601]: `main` function not found in crate `$CRATE`
+ --> tests/tuple_structs/error/non_crate_attribute_field.rs:4:58
+  |
+4 | struct Options(#[rename(Field0)] String, #[skip] String);
+  |                                                          ^ consider adding a `main` function to `$DIR/tests/tuple_structs/error/non_crate_attribute_field.rs`

@@ -1,0 +1,23 @@
+error: cannot find attribute `trait_name` in this scope
+ --> tests/tuple_structs/error/non_crate_attribute_item.rs:4:3
+  |
+4 | #[trait_name(Variants)]
+  |   ^^^^^^^^^^
+  |
+help: a built-in attribute with a similar name exists
+  |
+4 - #[trait_name(Variants)]
+4 + #[crate_name(Variants)]
+  |
+
+error: cannot find attribute `trait_visibility` in this scope
+ --> tests/tuple_structs/error/non_crate_attribute_item.rs:5:3
+  |
+5 | #[trait_visibility(pub)]
+  |   ^^^^^^^^^^^^^^^^
+
+error[E0601]: `main` function not found in crate `$CRATE`
+ --> tests/tuple_structs/error/non_crate_attribute_item.rs:6:32
+  |
+6 | struct Options(String, String);
+  |                                ^ consider adding a `main` function to `$DIR/tests/tuple_structs/error/non_crate_attribute_item.rs`

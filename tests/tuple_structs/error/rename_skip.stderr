@@ -1,0 +1,11 @@
+error: A field or variant cannot be both renamed and skipped.
+ --> tests/tuple_structs/error/rename_skip.rs:7:5
+  |
+7 |     String,
+  |     ^^^^^^
+
+error[E0601]: `main` function not found in crate `$CRATE`
+ --> tests/tuple_structs/error/rename_skip.rs:8:3
+  |
+8 | );
+  |   ^ consider adding a `main` function to `$DIR/tests/tuple_structs/error/rename_skip.rs`

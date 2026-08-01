@@ -1,0 +1,11 @@
+error: Unknown field: `nonexistent`. Available values: `rename`, `skip`
+ --> tests/structs/error/unknown_attribute_field.rs:5:18
+  |
+5 |     #[harvestype(nonexistent)]
+  |                  ^^^^^^^^^^^
+
+error[E0601]: `main` function not found in crate `$CRATE`
+ --> tests/structs/error/unknown_attribute_field.rs:7:2
+  |
+7 | }
+  |  ^ consider adding a `main` function to `$DIR/tests/structs/error/unknown_attribute_field.rs`

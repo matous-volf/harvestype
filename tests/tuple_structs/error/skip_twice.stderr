@@ -1,0 +1,11 @@
+error: Duplicate field `skip`
+ --> tests/tuple_structs/error/skip_twice.rs:6:18
+  |
+6 |     #[harvestype(skip)]
+  |                  ^^^^
+
+error[E0601]: `main` function not found in crate `$CRATE`
+ --> tests/tuple_structs/error/skip_twice.rs:8:3
+  |
+8 | );
+  |   ^ consider adding a `main` function to `$DIR/tests/tuple_structs/error/skip_twice.rs`

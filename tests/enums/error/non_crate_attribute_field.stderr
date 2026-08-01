@@ -1,0 +1,29 @@
+error: cannot find attribute `rename` in this scope
+ --> tests/enums/error/non_crate_attribute_field.rs:6:11
+  |
+6 |         #[rename(Field0)]
+  |           ^^^^^^
+
+error: cannot find attribute `skip` in this scope
+ --> tests/enums/error/non_crate_attribute_field.rs:8:11
+  |
+8 |         #[skip]
+  |           ^^^^
+
+error: cannot find attribute `rename` in this scope
+  --> tests/enums/error/non_crate_attribute_field.rs:11:14
+   |
+11 |     Second(#[rename(Field0)] String, #[skip] String),
+   |              ^^^^^^
+
+error: cannot find attribute `skip` in this scope
+  --> tests/enums/error/non_crate_attribute_field.rs:11:40
+   |
+11 |     Second(#[rename(Field0)] String, #[skip] String),
+   |                                        ^^^^
+
+error[E0601]: `main` function not found in crate `$CRATE`
+  --> tests/enums/error/non_crate_attribute_field.rs:13:2
+   |
+13 | }
+   |  ^ consider adding a `main` function to `$DIR/tests/enums/error/non_crate_attribute_field.rs`
