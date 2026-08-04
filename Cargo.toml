@@ -1,6 +1,6 @@
 [package]
 name = "harvestype"
-version = "1.0.1"
+version = "1.0.2"
 description = "Harvest your fields! A derive macro to expose the types of struct or enum fields as associated type aliases."
 keywords = ["derive", "struct", "field", "type", "alias"]
 categories = [
@@ -8,7 +8,7 @@ categories = [
     "development-tools::procedural-macro-helpers",
     "rust-patterns",
 ]
-repository = "https://codeberg.org/matous-volf/caseidae"
+repository = "https://codeberg.org/matous-volf/harvestype"
 license = "MPL-2.0"
 readme = "readme.md"
 rust-version = "1.88.0"
