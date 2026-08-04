@@ -22,5 +22,7 @@ jobs:
           system_dependencies: |
             # renovate: repology=alpine_3_24/cargo-expand
             cargo-expand=1.0.122-r0
+          # Proc-macro crates are not supported.
+          check_semver: false
           # The error messages can differ in older compiler versions.
           msrv_skipped_tests: error_messages
