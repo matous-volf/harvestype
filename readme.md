@@ -1,5 +1,5 @@
 <!-- markdownlint-disable-next-line first-line-heading no-inline-html -->
-<img src="assets/logo.png" height=150 alt="Logo">
+<img src="https://files.matousvolf.cz/public/harvestype/logo.png" height=150 alt="Logo">
 
 # Harvestype
 
