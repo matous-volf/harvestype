@@ -1,0 +1,11 @@
+error: Unknown field: `nonexistent`. Available values: `rename`, `skip`
+ --> tests/tuple_structs/error/unknown_attribute_field.rs:4:28
+  |
+4 | struct Struct(#[harvestype(nonexistent)] String);
+  |                            ^^^^^^^^^^^
+
+error[E0601]: `main` function not found in crate `$CRATE`
+ --> tests/tuple_structs/error/unknown_attribute_field.rs:4:50
+  |
+4 | struct Struct(#[harvestype(nonexistent)] String);
+  |                                                  ^ consider adding a `main` function to `$DIR/tests/tuple_structs/error/unknown_attribute_field.rs`

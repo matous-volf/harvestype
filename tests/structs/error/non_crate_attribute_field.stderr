@@ -1,0 +1,17 @@
+error: cannot find attribute `rename` in this scope
+ --> tests/structs/error/non_crate_attribute_field.rs:5:7
+  |
+5 |     #[rename(Field0)]
+  |       ^^^^^^
+
+error: cannot find attribute `skip` in this scope
+ --> tests/structs/error/non_crate_attribute_field.rs:7:7
+  |
+7 |     #[skip]
+  |       ^^^^
+
+error[E0601]: `main` function not found in crate `$CRATE`
+ --> tests/structs/error/non_crate_attribute_field.rs:9:2
+  |
+9 | }
+  |  ^ consider adding a `main` function to `$DIR/tests/structs/error/non_crate_attribute_field.rs`

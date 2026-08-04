@@ -1,0 +1,10 @@
+mod all;
+mod generic_consts;
+mod generic_lifetimes;
+mod generic_types;
+mod rename_field;
+mod rename_variant;
+mod skip_field;
+mod skip_variant;
+mod trait_name;
+mod trait_visibility;

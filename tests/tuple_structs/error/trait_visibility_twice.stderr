@@ -1,0 +1,11 @@
+error: Duplicate field `trait_visibility`
+ --> tests/tuple_structs/error/trait_visibility_twice.rs:5:14
+  |
+5 | #[harvestype(trait_visibility(pub))]
+  |              ^^^^^^^^^^^^^^^^
+
+error[E0601]: `main` function not found in crate `$CRATE`
+ --> tests/tuple_structs/error/trait_visibility_twice.rs:6:23
+  |
+6 | struct Struct(String);
+  |                       ^ consider adding a `main` function to `$DIR/tests/tuple_structs/error/trait_visibility_twice.rs`

@@ -1,0 +1,11 @@
+error: Unknown field: `nonexistent`. Available values: `trait_name`, `trait_visibility`
+ --> tests/enums/error/unknown_attribute_item.rs:4:14
+  |
+4 | #[harvestype(nonexistent)]
+  |              ^^^^^^^^^^^
+
+error[E0601]: `main` function not found in crate `$CRATE`
+ --> tests/enums/error/unknown_attribute_item.rs:7:2
+  |
+7 | }
+  |  ^ consider adding a `main` function to `$DIR/tests/enums/error/unknown_attribute_item.rs`

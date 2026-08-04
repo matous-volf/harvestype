@@ -1,0 +1,11 @@
+error: A field or variant cannot be both renamed and skipped.
+ --> tests/enums/error/skip_rename.rs:7:5
+  |
+7 |     field: String,
+  |     ^^^^^
+
+error[E0601]: `main` function not found in crate `$CRATE`
+ --> tests/enums/error/skip_rename.rs:8:2
+  |
+8 | }
+  |  ^ consider adding a `main` function to `$DIR/tests/enums/error/skip_rename.rs`

@@ -1,0 +1,11 @@
+error: Duplicate field `trait_visibility`
+ --> tests/enums/error/trait_visibility_twice.rs:5:14
+  |
+5 | #[harvestype(trait_visibility(pub))]
+  |              ^^^^^^^^^^^^^^^^
+
+error[E0601]: `main` function not found in crate `$CRATE`
+ --> tests/enums/error/trait_visibility_twice.rs:8:2
+  |
+8 | }
+  |  ^ consider adding a `main` function to `$DIR/tests/enums/error/trait_visibility_twice.rs`
