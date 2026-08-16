@@ -8,10 +8,15 @@ pub struct TractorWheel<I: Into<String>, SizeUnit, Tire>(
 )
 where
     Tire: From<String>;
+///A helper trait for exposing the types of `TractorWheel`'s fields. See the [docs of Harvestype](https://docs.rs/harvestype/latest/harvestype) for details.
 pub trait TractorWheelFields {
+    ///The type of the `0` field.
     type Field0;
+    ///The type of the `1` field.
     type Field1;
+    ///The type of the `2` field.
     type Field2;
+    ///The type of the `3` field.
     type Field3;
 }
 impl<I: Into<String>, SizeUnit, Tire> TractorWheelFields

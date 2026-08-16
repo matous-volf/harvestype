@@ -7,9 +7,13 @@ pub struct FixedWords {
     #[harvestype(rename(Borrow))]
     theft: u8,
 }
+///A helper trait for exposing the types of `FixedWords`'s fields. See the [docs of Harvestype](https://docs.rs/harvestype/latest/harvestype) for details.
 pub trait FixedWordsFields {
+    ///The type of the `old` field.
     type BornEarly;
+    ///The type of the `okay` field.
     type Okay;
+    ///The type of the `theft` field.
     type Borrow;
 }
 impl FixedWordsFields for FixedWords {

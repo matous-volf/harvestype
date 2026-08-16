@@ -9,10 +9,15 @@ where
     is_damaged: bool,
     size: SizeUnit,
 }
+///A helper trait for exposing the types of `TractorWheel`'s fields. See the [docs of Harvestype](https://docs.rs/harvestype/latest/harvestype) for details.
 pub trait TractorWheelFields {
+    ///The type of the `inner` field.
     type Inner;
+    ///The type of the `tire` field.
     type Tire;
+    ///The type of the `is_damaged` field.
     type IsDamaged;
+    ///The type of the `size` field.
     type Size;
 }
 impl<I: Into<String>, SizeUnit, Tire> TractorWheelFields

@@ -11,13 +11,21 @@ pub enum FixedWords {
     #[harvestype(rename(NeverSeen))]
     Nonexistent,
 }
+///A helper trait for exposing the types of `FixedWords`'s fields. See the [docs of Harvestype](https://docs.rs/harvestype/latest/harvestype) for details.
 pub trait FixedWordsFields {
+    ///The type of the `Titled` variant's `old` field.
     type TitledOld;
+    ///The type of the `Titled` variant's `okay` field.
     type TitledOkay;
+    ///The type of the `Titled` variant's `theft` field.
     type TitledTheft;
+    ///The type of the `Same` variant's `0` field.
     type SameField0;
+    ///The type of the `Unchanged` variant's `old` field.
     type UnchangedOld;
+    ///The type of the `Unchanged` variant's `okay` field.
     type UnchangedOkay;
+    ///The type of the `Untitled` variant's `0` field.
     type UntitledField0;
 }
 impl FixedWordsFields for FixedWords {

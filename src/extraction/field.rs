@@ -59,29 +59,44 @@ impl TryFrom<FieldInput> for Field {
 pub(crate) struct FieldTypeOutput {
     pub(crate) ident: Ident,
     pub(crate) ty: Type,
+    pub(crate) doc_text: String,
 }
 
 impl FieldTypeOutput {
     pub(crate) fn from_field(
         Field {
-            ident,
+            ident: field_ident,
             ty,
             exposure,
         }: Field,
         index: usize,
-        prefix: Option<impl Display>,
+        enum_variant_name: Option<impl Display>,
     ) -> Option<Self> {
-        let ident = match exposure {
-            Exposure::Standard => ident
+        let type_ident = match exposure {
+            Exposure::Standard => field_ident
+                .as_ref()
                 .map(|ident| ident.to_type_name())
                 .unwrap_or_else(|| format_ident!("Field{index}")),
             Exposure::Rename(ident) => ident,
             Exposure::Skip => return None,
         };
-        let ident = match prefix {
-            Some(prefix) => format_ident!("{prefix}{ident}"),
-            None => ident,
+        let type_ident = match enum_variant_name.as_ref() {
+            Some(enum_variant_name) => format_ident!("{enum_variant_name}{type_ident}"),
+            None => type_ident,
         };
-        Some(Self { ident, ty })
+        let doc_text = format!(
+            "The type of the{} `{}` field.",
+            enum_variant_name
+                .map(|name| format!(" `{name}` variant's"))
+                .unwrap_or_else(|| "".to_owned()),
+            field_ident
+                .map(|ident| ident.to_string())
+                .unwrap_or_else(|| index.to_string())
+        );
+        Some(Self {
+            ident: type_ident,
+            ty,
+            doc_text,
+        })
     }
 }

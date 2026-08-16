@@ -204,12 +204,29 @@ pub fn field_types(input: proc_macro::TokenStream) -> proc_macro::TokenStream {
         TokenStream,
         TokenStream,
     ) = field_associated_types
-        .map(|FieldTypeOutput { ident, ty }| {
-            (quote! { type #ident; }, quote! { type #ident = #ty; })
-        })
+        .map(
+            |FieldTypeOutput {
+                 ident,
+                 ty,
+                 doc_text,
+             }| {
+                (
+                    quote! {
+                        #[doc = #doc_text]
+                        type #ident;
+                    },
+                    quote! { type #ident = #ty; },
+                )
+            },
+        )
         .unzip();
+    let trait_doc_text = format!(
+        "A helper trait for exposing the types of `{ident}`'s fields. See the [docs of \
+        Harvestype](https://docs.rs/harvestype/latest/harvestype) for details."
+    );
 
     quote! {
+        #[doc = #trait_doc_text]
         #trait_visibility trait #trait_name {
             #field_associated_types_in_trait
         }

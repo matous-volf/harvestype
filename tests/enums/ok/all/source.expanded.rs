@@ -52,18 +52,31 @@ where
         level_count: String,
     },
 }
+///A helper trait for exposing the types of `Videogame`'s fields. See the [docs of Harvestype](https://docs.rs/harvestype/latest/harvestype) for details.
 pub(super) trait HarvestedFields {
+    ///The type of the `BachAVrah` variant's `title` field.
     type BachAVrahTitle;
+    ///The type of the `BachAVrah` variant's `release_year` field.
     type BachAVrahReleaseYear;
+    ///The type of the `BachAVrah` variant's `developer` field.
     type BachAVrahDeveloper;
+    ///The type of the `BachAVrah` variant's `level_count` field.
     type BachAVrahLevelCount;
+    ///The type of the `BachAVrah` variant's `theme_colour` field.
     type BachAVrahThemeColor;
+    ///The type of the `BachAVrah` variant's `players` field.
     type BachAVrahPlayers;
+    ///The type of the `KingdomTwoCrowns` variant's `1` field.
     type KingdomTwoCrownsCoinCount;
+    ///The type of the `KingdomTwoCrowns` variant's `2` field.
     type KingdomTwoCrownsField2;
+    ///The type of the `NaNozky` variant's `developer` field.
     type NaNozkyDeveloper;
+    ///The type of the `NaNozky` variant's `title` field.
     type NaNozkyName;
+    ///The type of the `NaNozky` variant's `controls` field.
     type NaNozkyControls;
+    ///The type of the `NaNozky` variant's `level_count` field.
     type NaNozkyLevelCount;
 }
 impl<

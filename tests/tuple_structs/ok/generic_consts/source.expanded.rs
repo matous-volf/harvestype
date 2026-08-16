@@ -5,9 +5,13 @@ pub struct TheNeverhood<const CLAY_VOLUME: usize, const HOBORG_AGE: i16>(
     String,
     i128,
 );
+///A helper trait for exposing the types of `TheNeverhood`'s fields. See the [docs of Harvestype](https://docs.rs/harvestype/latest/harvestype) for details.
 pub trait TheNeverhoodFields {
+    ///The type of the `0` field.
     type Field0;
+    ///The type of the `1` field.
     type Field1;
+    ///The type of the `2` field.
     type Field2;
 }
 impl<const CLAY_VOLUME: usize, const HOBORG_AGE: i16> TheNeverhoodFields
