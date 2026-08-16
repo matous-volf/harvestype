@@ -1,6 +1,6 @@
 [package]
 name = "harvestype"
-version = "1.0.2"
+version = "1.0.3"
 description = "Harvest your fields! A derive macro to expose the types of struct or enum fields as associated type aliases."
 keywords = ["derive", "struct", "field", "type", "alias"]
 categories = [
