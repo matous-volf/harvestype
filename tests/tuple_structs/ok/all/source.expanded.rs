@@ -21,12 +21,19 @@ pub struct Videogame<
 )
 where
     T: PartialEq<Developer>;
+///A helper trait for exposing the types of `Videogame`'s fields. See the [docs of Harvestype](https://docs.rs/harvestype/latest/harvestype) for details.
 pub(super) trait HarvestedFields {
+    ///The type of the `0` field.
     type Field0;
+    ///The type of the `1` field.
     type Field1;
+    ///The type of the `2` field.
     type Field2;
+    ///The type of the `3` field.
     type Field3;
+    ///The type of the `5` field.
     type ThemeColor;
+    ///The type of the `6` field.
     type Field6;
 }
 impl<
